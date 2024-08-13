@@ -19,7 +19,7 @@ Figma is a powerful design tool that enables me to map out the structure of a we
                implementation evolved as I integrated new concepts and features.
 
 
-**Figma Wireframe**
+ ### Figma Wireframe
 
 Below is the basic wireframe created in Figma:
 

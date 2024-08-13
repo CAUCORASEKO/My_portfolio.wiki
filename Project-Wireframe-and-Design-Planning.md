@@ -4,18 +4,19 @@ Before diving into the development of this portfolio, I started with a fundament
 Why Figma?
 
 Figma is a powerful design tool that enables me to map out the structure of a website with ease. By creating a wireframe in Figma, I could experiment with different layouts, adjust proportions, and ensure that the user experience would be intuitive and seamless.
-The Design Process
 
-     **Idea Formation:**   The first step was to brainstorm and conceptualize the layout. 
-                        I focused on the key sections I wanted to include, such as 
-                        the introduction, project showcase, about me, and contact sections.
+## The Design Process
 
-     **Wireframe Creation:** After forming the idea, I translated it into a visual representation in Figma. 
-                            This wireframe was simple but effective in guiding the overall structure.
+**Idea Formation:** The first step was to brainstorm and conceptualize the layout. 
+                    I focused on the key sections I wanted to include, such as 
+                    the introduction, project showcase, about me, and contact sections.
 
-              **Iteration:** Once I began developing the site, new ideas naturally emerged. 
-                            While the wireframe provided a solid foundation, the final 
-                            implementation evolved as I integrated new concepts and features.
+**Wireframe Creation:** After forming the idea, I translated it into a visual representation in Figma. 
+                        This wireframe was simple but effective in guiding the overall structure.
+
+**Iteration:** Once I began developing the site, new ideas naturally emerged. 
+               While the wireframe provided a solid foundation, the final 
+               implementation evolved as I integrated new concepts and features.
 
 
 **Figma Wireframe**

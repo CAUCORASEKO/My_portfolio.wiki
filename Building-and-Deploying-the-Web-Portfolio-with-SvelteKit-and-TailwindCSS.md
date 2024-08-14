@@ -107,7 +107,8 @@ Use platforms like Netlify or Vercel for easy deployment.
 Run the following command to start the local server:
 
 
-´´´npm run dev´´´
+```bash
+npm run dev
 
 ## 11. Final Touches
 

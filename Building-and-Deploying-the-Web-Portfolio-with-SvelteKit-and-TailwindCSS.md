@@ -3,20 +3,28 @@ If you don't want to run the entire project, here is a basic guide to creating a
 Introduction
 
 This wiki will guide you step-by-step through the process of building and deploying a responsive web portfolio using SvelteKit and TailwindCSS. By the end of this guide, you'll have a fully functional and visually appealing portfolio hosted on the web.
-Table of Contents
 
-    [Project Setup](https://github.com/CAUCORASEKO/My_portfolio/wiki/_new#project-setup)
-    [Installing Dependencies](https://github.com/CAUCORASEKO/My_portfolio/wiki/_new#installing-dependencies)
-    [Configuring TailwindCSS](https://github.com/CAUCORASEKO/My_portfolio/wiki/_new#configuring-tailwindcss)
-    [Setting up the Project Structure](https://github.com/CAUCORASEKO/My_portfolio/wiki/_new#setting-up-the-project-structure)
-    [Styling with TailwindCSS](https://github.com/CAUCORASEKO/My_portfolio/wiki/_new#styling-with-tailwindcss)
-    [Adding Components](https://github.com/CAUCORASEKO/My_portfolio/wiki/_new#adding-components)
-    [Implementing Particle.js Background](https://github.com/CAUCORASEKO/My_portfolio/wiki/_new#implementing-particlejs-background)
-    [Building the Layout](https://github.com/CAUCORASEKO/My_portfolio/wiki/_new#building-the-layout)
-    [Creating the Main Sections](https://github.com/CAUCORASEKO/My_portfolio/wiki/_new#creating-the-main-sections)
-    [Deploying the Portfolio](https://github.com/CAUCORASEKO/My_portfolio/wiki/_new#deploying-the-portfolio)
-    [Final Touches](https://github.com/CAUCORASEKO/My_portfolio/wiki/_new#final-touches)
-    [Conclusion](https://github.com/CAUCORASEKO/My_portfolio/wiki/_new#conclusion)
+
+Table of Contents.
+
+    
+1 . Project Setup
+2 . Installing Dependencies
+3 . Configuring TailwindCSS
+4 . Setting up the Project Structure
+5 . Styling with TailwindCSS
+6 . Adding Components
+7 . Implementing Particle.js Background
+8 . Building the Layout
+9 . Creating the Main Sections
+10. Deploying the Portfolio
+11. Final Touches
+12. Conclusion
+
+
+
+  
+
 
 1. Project Setup
 

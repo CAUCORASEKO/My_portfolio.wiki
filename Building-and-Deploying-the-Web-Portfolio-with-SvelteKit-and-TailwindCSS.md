@@ -29,7 +29,9 @@ This wiki will guide you step-by-step through the process of building and deploy
 
 Start by initializing a new SvelteKit project.
 
+```
 npm create svelte@latest
+```
 
 Choose a skeleton project.
 Enable ESLint for code linting.

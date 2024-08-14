@@ -109,7 +109,7 @@ Run the following command to start the local server:
 
 ```bash
 npm run dev
-
+```
 ## 11. Final Touches
 
 Add custom fonts and icons (e.g., Google Fonts, Font Awesome).

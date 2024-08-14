@@ -5,21 +5,20 @@ Introduction
 This wiki will guide you step-by-step through the process of building and deploying a responsive web portfolio using SvelteKit and TailwindCSS. By the end of this guide, you'll have a fully functional and visually appealing portfolio hosted on the web.
 
 
-Table of Contents.
+# Table of Contents : 
 
-    
-1 . Project Setup
-2 . Installing Dependencies
-3 . Configuring TailwindCSS
-4 . Setting up the Project Structure
-5 . Styling with TailwindCSS
-6 . Adding Components
-7 . Implementing Particle.js Background
-8 . Building the Layout
-9 . Creating the Main Sections
-10. Deploying the Portfolio
-11. Final Touches
-12. Conclusion
+* Project Setup
+* Installing Dependencies
+* Configuring TailwindCSS
+* Setting up the Project Structure
+* Styling with TailwindCSS
+* Adding Components
+* Implementing Particle.js Background
+* Building the Layout
+* Creating the Main Sections
+* Deploying the Portfolio
+* Final Touches
+* Conclusion
 
 
 

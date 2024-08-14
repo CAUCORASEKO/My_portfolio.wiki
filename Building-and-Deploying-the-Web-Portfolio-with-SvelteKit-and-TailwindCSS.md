@@ -41,10 +41,12 @@ Open the project in your preferred code editor (e.g., Visual Studio Code).
 
 Install the necessary dependencies, including TailwindCSS.
 
-bash
 
+```
 npm install
 npx tailwindcss init -p
+
+```
 
 ## 3. Configuring TailwindCSS
 
@@ -109,7 +111,7 @@ Use platforms like Netlify or Vercel for easy deployment.
 Run the following command to start the local server:
 
 
-```bash
+```
 npm run dev
 ```
 ## 11. Final Touches
